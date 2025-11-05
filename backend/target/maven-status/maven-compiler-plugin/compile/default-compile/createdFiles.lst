@@ -1,0 +1,13 @@
+com\seminar\dto\QueryRequest.class
+com\seminar\model\ColumnMetadata.class
+com\seminar\model\ForeignKeyMetadata.class
+com\seminar\config\CorsConfig.class
+com\seminar\config\DatabaseConfig.class
+com\seminar\controller\QueryController.class
+com\seminar\controller\DDLController.class
+com\seminar\SeminarManagementApplication.class
+com\seminar\service\DatabaseService.class
+com\seminar\controller\SchemaController.class
+com\seminar\model\TableMetadata.class
+com\seminar\controller\DMLController.class
+com\seminar\dto\QueryResponse.class
